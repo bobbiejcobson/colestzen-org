@@ -1,0 +1,30 @@
+# ColestZen Product Guide
+
+> Independent, affiliate-funded information page about ColestZen, an 18-ingredient capsule dietary supplement marketed for cholesterol wellness. Not the manufacturer or seller. Facts checked 1 December 2026.
+
+## Key facts
+- Form and serving: capsules; two capsules each morning with water per the official site.
+- Supply: 60 capsules per bottle per the label image, approximately 30 days.
+- Allergens: no allergen statement published on the official site.
+- No clinical trial of the finished product was found; the sales page reference list includes ingredients not present in the formula.
+- The 6-bottle product image shows a different second bonus title from the three bonuses listed in the page text.
+- Listed ingredients: Bitter Melon Extract (fruit); Cinnamon (bark); Licorice Extract (root); Gymnema Sylvestre Powder (leaf); Banaba Extract (leaf); Mulberry Fruit Powder; Yarrow Herb Powder; Cayenne Pepper Extract; Juniper Berry Powder; L-Taurine; Alpha Lipoic Acid; Vitamin C; Vitamin E; Biotin; Magnesium; Zinc; Manganese; Chromium
+- Package prices shown: 2 Bottles $79/bottle (Shipping), 3 Bottles $69/bottle (Shipping), 6 Bottles $49/bottle (FREE Shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Retailer: BuyGoods
+
+## Main pages
+- [Home](https://colestzen-org.vercel.app/): overview and product information
+- [Ingredients](https://colestzen-org.vercel.app/#ingredients): published ingredients and amounts
+- [Comparison](https://colestzen-org.vercel.app/#comparison): how to compare it with other supplements
+- [Pricing](https://colestzen-org.vercel.app/#pricing): package options
+- [FAQ](https://colestzen-org.vercel.app/#faq): 10 questions
+- [Sources](https://colestzen-org.vercel.app/#sources): educational resources
+
+## Legal
+- [Privacy Policy](https://colestzen-org.vercel.app/privacy-policy/)
+- [Terms of Use](https://colestzen-org.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://colestzen-org.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://colestzen-org.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://colestzen-org.vercel.app/shipping-policy/)
+- [Refund Policy](https://colestzen-org.vercel.app/refund-policy/)
